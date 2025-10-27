@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Salinet Imobiliária</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #f8f8f8;
+      }
+
+      header {
+        background-color: #004aad;
+        color: white;
+        padding: 20px;
+        text-align: center;
+      }
+
+      nav {
+        display: flex;
+        justify-content: center;
+        background-color: #03306b;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        padding: 15px;
+        transition: background 0.3s;
+      }
+
+      nav a:hover {
+        background-color: #0055cc;
+      }
+
+      main {
+        max-width: 1000px;
+        margin: 20px auto;
+        padding: 20px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .imoveis {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        overflow: hidden;
+        transition: transform 0.3s;
+      }
+
+      .card:hover {
+        transform: scale(1.03);
+      }
+
+      .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .card h3 {
+        margin: 10px;
+      }
+
+      .card p {
+        margin: 0 10px 10px;
+        color: #555;
+      }
+
+      footer {
+        text-align: center;
+        background-color: #004aad;
+        color: white;
+        padding: 10px;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Salinet Imobiliária</h1>
+      <p>Encontre a casa dos seus sonhos!</p>
+    </header>
+
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Comprar</a>
+      <a href="#">Alugar</a>
+      <a href="#">Contato</a>
+    </nav>
+
+    <main>
+      <h2>Imóveis disponíveis</h2>
+      <div class="imoveis">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Casa 1" />
+          <h3>Casa moderna - Centro</h3>
+          <p>R$ 850.000 • 3 quartos • 2 banheiros</p>
+        </div>
+
+        <div class="card">
+          <<img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c?w=600" alt="Casa 2"  />
+          <h3>Apartamento - Beira-mar</h3>
+          <p>R$ 1.200.000 • 2 suítes • Vista para o mar</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600" alt="Casa 3" />
+          <h3>Casa para alugar - Bairro Verde</h3>
+          <p>R$ 2.500/mês • 4 quartos • Área gourmet</p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>© 2025 Salinet Imobiliária — Todos os direitos reservados</p>
+    </footer>
+  </body>
+</html>
